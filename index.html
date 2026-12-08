@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vet On Care Animal Clinic &amp; Surgery</title>
+  <meta name="description" content="Vet On Care Animal Clinic & Surgery: gentle, modern veterinary care for dogs, cats and small pets. Consultations, vaccinations, dental care, diagnostics and in-house surgery." />
+  <meta name="theme-color" content="#0F766E" />
+  <meta property="og:title" content="Vet On Care Animal Clinic & Surgery" />
+  <meta property="og:description" content="Gentle, modern veterinary care for dogs, cats and small pets, from check-ups to surgery." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <meta property="og:image" content="https://njmeennabil.github.io/vet-on-care-project/assets/img/logo-512.png" />
+  <meta property="og:url" content="https://njmeennabil.github.io/vet-on-care-project/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&family=Varela+Round&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- Icon sprite (Lucide-style line icons) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+      <symbol id="i-syringe" viewBox="0 0 24 24"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+      <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.2 0 2 .8 3.3 1.5 4.8.6 1.4.8 3 1.1 4.6.3 1.9.9 4.4 2.2 4.4 1.6 0 1.6-4.5 4.2-4.5s2.6 4.5 4.2 4.5c1.3 0 1.9-2.5 2.2-4.4.3-1.6.5-3.2 1.1-4.6.7-1.5 1.5-2.8 1.5-4.8C21 4.8 19.2 3 17 3c-1.8 0-2.9 1-5 1S8.8 3 7 3Z"/></symbol>
+      <symbol id="i-microscope" viewBox="0 0 24 24"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></symbol>
+      <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+      <symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Vet On Care Animal Clinic and Surgery, home">
+        <img src="assets/img/logo.png" alt="" width="48" height="48" />
+        <span class="brand-text">
+          <span class="brand-name">Vet On Care</span>
+          <span class="brand-sub">Animal Clinic &amp; Surgery</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#surgery">Surgery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-accent nav-cta-mobile" href="#book">Book appointment</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="#" data-cfg-href="tel" aria-label="Call the clinic">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span data-cfg="phoneDisplay">+60 11-2866 8276</span>
+        </a>
+        <a class="btn btn-accent btn-sm" href="#book">Book appointment</a>
+        <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+          <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg> Animal clinic &amp; surgery</p>
+          <h1 class="reveal">Gentle care for every paw, from first check-up to surgery.</h1>
+          <p class="lead reveal">Vet On Care is a friendly neighbourhood clinic with a fully equipped surgical theatre. We treat dogs, cats, rabbits and small pets, and we explain every step so you always know what's happening and why.</p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-accent btn-lg" href="#book">
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+              Book an appointment
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#" data-cfg-href="tel">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              Call the clinic
+            </a>
+          </div>
+          <ul class="hero-trust reveal" aria-label="Highlights">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Registered veterinarians</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg> In-house surgery</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-microscope"/></svg> On-site diagnostics</li>
+          </ul>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="art-blob"></div>
+          <svg class="pets" viewBox="0 0 420 380" role="presentation">
+            <!-- Dog -->
+            <g transform="translate(150 190)">
+              <ellipse cx="-62" cy="-18" rx="30" ry="58" transform="rotate(18 -62 -18)" fill="#9A6A3F"/>
+              <ellipse cx="62" cy="-18" rx="30" ry="58" transform="rotate(-18 62 -18)" fill="#9A6A3F"/>
+              <circle r="78" fill="#E8B46B"/>
+              <ellipse cx="-30" cy="-46" rx="26" ry="22" fill="#F3CB8F" opacity=".7"/>
+              <ellipse cx="0" cy="32" rx="46" ry="36" fill="#FFF4E2"/>
+              <circle cx="-28" cy="-10" r="8" fill="#1E293B"/>
+              <circle cx="28" cy="-10" r="8" fill="#1E293B"/>
+              <circle cx="-25" cy="-13" r="2.6" fill="#fff"/>
+              <circle cx="31" cy="-13" r="2.6" fill="#fff"/>
+              <path d="M-14 16c0-7 28-7 28 0 0 8-8 13-14 13s-14-5-14-13Z" fill="#1E293B"/>
+              <path d="M0 29v10M0 39c-6 8-16 8-20 2M0 39c6 8 16 8 20 2" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="0" cy="58" rx="9" ry="10" fill="#F28C8C"/>
+              <circle cx="-48" cy="20" r="9" fill="#F5A3A3" opacity=".55"/>
+              <circle cx="48" cy="20" r="9" fill="#F5A3A3" opacity=".55"/>
+            </g>
+            <!-- Cat -->
+            <g transform="translate(300 232)">
+              <path d="M-56 -20 -50 -84 -10 -52Z" fill="#7C8798"/>
+              <path d="M56 -20 50 -84 10 -52Z" fill="#7C8798"/>
+              <path d="M-46 -34 -44 -70 -20 -50Z" fill="#F4B6C2"/>
+              <path d="M46 -34 44 -70 20 -50Z" fill="#F4B6C2"/>
+              <ellipse rx="64" ry="58" fill="#A3ADBB"/>
+              <path d="M-14 -56c4 10 4 18 0 24M0 -58v26M14 -56c-4 10-4 18 0 24" fill="none" stroke="#7C8798" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="-24" cy="-2" rx="9" ry="11" fill="#2F855A"/>
+              <ellipse cx="24" cy="-2" rx="9" ry="11" fill="#2F855A"/>
+              <ellipse cx="-24" cy="-2" rx="3.4" ry="9" fill="#1E293B"/>
+              <ellipse cx="24" cy="-2" rx="3.4" ry="9" fill="#1E293B"/>
+              <circle cx="-21" cy="-6" r="2.2" fill="#fff"/>
+              <circle cx="27" cy="-6" r="2.2" fill="#fff"/>
+              <path d="M-7 16h14l-7 8Z" fill="#E88A9C"/>
+              <path d="M0 24c-3 7-11 8-15 3M0 24c3 7 11 8 15 3" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M-26 18-62 12M-26 25-60 30M26 18 62 12M26 25 60 30" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+            <!-- Stethoscope -->
+            <g fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round">
+              <path d="M96 300c0 40 46 58 84 46s58-40 70-78"/>
+              <path d="M96 300v-18M60 268c0 24 16 36 36 36s36-12 36-36"/>
+            </g>
+            <circle cx="250" cy="262" r="14" fill="#0F766E"/>
+            <circle cx="250" cy="262" r="6" fill="#CCFBF1"/>
+          </svg>
+
+          <div class="float-card fc-1">
+            <span class="fc-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart-pulse"/></svg></span>
+            <span><strong>Monitored anaesthesia</strong><small>Every surgical patient</small></span>
+          </div>
+          <div class="float-card fc-2">
+            <span class="fc-icon fc-icon-warm"><svg class="icon" aria-hidden="true"><use href="#i-syringe"/></svg></span>
+            <span><strong>Vaccines &amp; deworming</strong><small>Puppies, kittens &amp; adults</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">What we do</p>
+          <h2 id="services-title">Complete care under one roof</h2>
+          <p class="section-lead">From routine wellness visits to complex procedures, your pet stays with one team that knows their history.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="card service reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-stethoscope"/></svg></span>
+            <h3>Consultations &amp; check-ups</h3>
+            <p>Nose-to-tail health exams, weight and nutrition advice, and senior pet wellness plans.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-syringe"/></svg></span>
+            <h3>Vaccination &amp; parasite control</h3>
+            <p>Core and lifestyle vaccines, deworming, and tick, flea and heartworm prevention.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="card-icon card-icon-warm"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg></span>
+            <h3>Surgery</h3>
+            <p>Spay and neuter, soft-tissue surgery, wound repair and selected orthopaedic procedures.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-tooth"/></svg></span>
+            <h3>Dental care</h3>
+            <p>Scaling and polishing under anaesthesia, extractions and at-home dental care guidance.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-microscope"/></svg></span>
+            <h3>Laboratory tests</h3>
+            <p>In-house blood work, urine and skin tests for faster answers and quicker treatment.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span>
+            <h3>X-ray &amp; ultrasound</h3>
+            <p>Digital imaging to look closely at bones, organs and pregnancies without guesswork.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg></span>
+            <h3>Ward &amp; inpatient care</h3>
+            <p>Quiet, clean wards with separate spaces for dogs and cats during treatment and recovery.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg></span>
+            <h3>Microchipping</h3>
+            <p>A quick, permanent ID so your pet can find their way home if they ever get lost.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SURGERY ============ -->
+    <section class="section surgery" id="surgery" aria-labelledby="surgery-title">
+      <div class="container surgery-grid">
+        <div class="surgery-copy reveal">
+          <p class="eyebrow eyebrow-light">Animal surgery</p>
+          <h2 id="surgery-title">Surgery done carefully, explained clearly</h2>
+          <p>Surgery can feel scary. Before any procedure, our vet walks you through what will happen, the risks, the cost estimate and how recovery works at home. You decide with all the facts.</p>
+          <ul class="checklist">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Spay &amp; neuter (cats, dogs and rabbits)</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Lump and mass removal</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Wound and laceration repair</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Caesarean section</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Foreign body removal</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Selected orthopaedic procedures</li>
+          </ul>
+          <a class="btn btn-light" href="#book">Ask about a procedure <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <ol class="safety-steps">
+          <li class="safety reveal">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Pre-surgical check</h3>
+              <p>Physical exam and blood tests to make sure your pet is fit for anaesthesia.</p>
+            </div>
+          </li>
+          <li class="safety reveal">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Monitored anaesthesia</h3>
+              <p>Heart rate, breathing, oxygen and temperature are watched throughout the procedure.</p>
+            </div>
+          </li>
+          <li class="safety reveal">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Pain management</h3>
+              <p>Pain relief before, during and after surgery so recovery is as comfortable as possible.</p>
+            </div>
+          </li>
+          <li class="safety reveal">
+            <span class="step-num">04</span>
+            <div>
+              <h3>Recovery &amp; follow-up</h3>
+              <p>A calm recovery ward, clear home-care instructions and a follow-up check with your vet.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ YOUR VISIT ============ -->
+    <section class="section" aria-labelledby="visit-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Your visit</p>
+          <h2 id="visit-title">Simple from booking to going home</h2>
+        </header>
+        <ol class="visit-steps">
+          <li class="visit reveal">
+            <span class="visit-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+            <h3>Book</h3>
+            <p>Send us a WhatsApp message or call. Walk-ins are welcome during opening hours.</p>
+          </li>
+          <li class="visit reveal">
+            <span class="visit-icon"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg></span>
+            <h3>Check in</h3>
+            <p>Bring any previous records and vaccination cards. Keep dogs on a leash and cats in a carrier.</p>
+          </li>
+          <li class="visit reveal">
+            <span class="visit-icon"><svg class="icon" aria-hidden="true"><use href="#i-stethoscope"/></svg></span>
+            <h3>Examine &amp; explain</h3>
+            <p>Your vet examines your pet, explains the findings and talks you through options and costs.</p>
+          </li>
+          <li class="visit reveal">
+            <span class="visit-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <h3>Home &amp; follow-up</h3>
+            <p>Go home with clear instructions. We're a message away if you have questions later.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About us</p>
+          <h2 id="about-title">A clinic that treats your pet like family</h2>
+          <p>At Vet On Care, good medicine and kindness go together. We take time to listen, we handle anxious pets gently, and we never rush you into decisions. Whether it's a first puppy vaccine or a major operation, you'll get honest advice and a clear plan.</p>
+          <a class="btn btn-ghost" href="#contact">Visit the clinic <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="values">
+          <div class="value card reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <h3>Fear-free handling</h3>
+            <p>Calm voices, gentle restraint and treats wherever possible.</p>
+          </div>
+          <div class="value card reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg></span>
+            <h3>Clear costs</h3>
+            <p>An estimate before treatment, with no surprises at the counter.</p>
+          </div>
+          <div class="value card reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+            <h3>One caring team</h3>
+            <p>Vets and nurses who know your pet's history visit after visit.</p>
+          </div>
+          <div class="value card reveal">
+            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-activity"/></svg></span>
+            <h3>Modern equipment</h3>
+            <p>Surgical theatre, lab and imaging on site for faster answers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="pets-band reveal">
+          <p class="pets-label">Pets we care for</p>
+          <ul class="pets-list">
+            <li>Dogs</li><li>Cats</li><li>Rabbits</li><li>Hamsters &amp; guinea pigs</li><li>Other small pets</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions pet owners often ask</h2>
+        </header>
+        <div class="faq-list">
+          <details class="faq reveal">
+            <summary>Do I need an appointment, or can I walk in?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-body"><p>Walk-ins are welcome during opening hours. Booking ahead by WhatsApp or phone shortens your waiting time, and it's required for surgery and dental procedures.</p></div>
+          </details>
+          <details class="faq reveal">
+            <summary>When should my puppy or kitten get vaccinated?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-body"><p>Most puppies and kittens start their vaccines at 6 to 8 weeks old, with boosters every 3 to 4 weeks until about 16 weeks. Your vet will set a schedule that suits your pet's age and lifestyle.</p></div>
+          </details>
+          <details class="faq reveal">
+            <summary>How do I prepare my pet for surgery?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-body"><p>Usually no food from the night before (water is fine until the morning), but follow the exact instructions your vet gives you. We'll do a pre-surgical check and confirm the plan with you before anything starts.</p></div>
+          </details>
+          <details class="faq reveal">
+            <summary>What age should I spay or neuter my pet?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-body"><p>Many cats and dogs are sterilised from around 5 to 6 months old, though the best timing depends on species, breed and size. Ask us at your next visit and we'll recommend what's right for your pet.</p></div>
+          </details>
+          <details class="faq reveal">
+            <summary>Can I get a cost estimate before treatment?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-body"><p>Yes. After the examination your vet will give you an estimate for the recommended treatment, so you can decide with confidence.</p></div>
+          </details>
+          <details class="faq reveal">
+            <summary>What should I do in an emergency?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-body"><p>Call us straight away so the team can prepare for your arrival. Signs that need urgent care include difficulty breathing, heavy bleeding, collapse, seizures, suspected poisoning or straining to urinate.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section book" id="book" aria-labelledby="book-title">
+      <div class="container book-grid">
+        <div class="book-copy reveal">
+          <p class="eyebrow">Book a visit</p>
+          <h2 id="book-title">Request an appointment</h2>
+          <p>Fill in the details and tap send. Your request opens in WhatsApp, ready to send to our front desk. We'll reply to confirm a time.</p>
+          <ul class="book-points">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg> Fast replies during opening hours</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Prefer to talk? <a href="#" data-cfg-href="tel"><span data-cfg="phoneDisplay">+60 11-2866 8276</span></a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-activity"/></svg> For emergencies, please call instead of messaging</li>
+          </ul>
+        </div>
+
+        <form class="book-form card reveal" id="book-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required />
+              <p class="field-error" id="f-name-err" hidden>Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone number</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+              <p class="field-error" id="f-phone-err" hidden>Please enter a phone number we can reach.</p>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-pet">Pet's name</label>
+              <input id="f-pet" name="pet" type="text" />
+            </div>
+            <div class="field">
+              <label for="f-species">Type of pet</label>
+              <select id="f-species" name="species">
+                <option>Dog</option>
+                <option>Cat</option>
+                <option>Rabbit</option>
+                <option>Small pet (hamster, guinea pig…)</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-service">Reason for visit</label>
+              <select id="f-service" name="service">
+                <option>General check-up</option>
+                <option>Vaccination / deworming</option>
+                <option>Sick or injured pet</option>
+                <option>Surgery consultation</option>
+                <option>Spay / neuter</option>
+                <option>Dental care</option>
+                <option>Lab tests / X-ray / ultrasound</option>
+                <option>Microchipping</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-date">Preferred date</label>
+              <input id="f-date" name="date" type="date" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-notes">Anything we should know? <span class="optional">(optional)</span></label>
+            <textarea id="f-notes" name="notes" rows="3" placeholder="Symptoms, age of your pet, preferred time…"></textarea>
+          </div>
+          <button class="btn btn-accent btn-lg btn-block" type="submit">
+            <svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>
+            Send request via WhatsApp
+          </button>
+          <p class="form-note">Your details are only used to arrange this appointment.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Find us</p>
+          <h2 id="contact-title">Visit Vet On Care</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+              <div><h3>Address</h3><p data-cfg="address">Clinic address goes here</p>
+                <a class="text-link" href="#" data-cfg-href="maps" target="_blank" rel="noopener">Get directions <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+            </li>
+            <li>
+              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <div><h3>Phone &amp; WhatsApp</h3><p><a href="#" data-cfg-href="tel"><span data-cfg="phoneDisplay">+60 11-2866 8276</span></a></p></div>
+            </li>
+            <li>
+              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <div><h3>Email</h3><p><a href="#" data-cfg-href="mailto"><span data-cfg="email">hello@example.com</span></a></p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hours card reveal">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Opening hours</h3>
+          <table class="hours-table" id="hours-table">
+            <tbody><!-- filled from config.js --></tbody>
+          </table>
+          <p class="hours-note" data-cfg="hoursNote">Hours may change on public holidays.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="map-wrap reveal">
+          <iframe id="map-frame" title="Map showing the Vet On Care clinic location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#top">
+          <img src="assets/img/logo.png" alt="" width="44" height="44" />
+          <span class="brand-text">
+            <span class="brand-name">Vet On Care</span>
+            <span class="brand-sub">Animal Clinic &amp; Surgery</span>
+          </span>
+        </a>
+        <p>Gentle, modern veterinary care for dogs, cats and small pets.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Clinic</h3>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#surgery">Surgery</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="#" data-cfg-href="tel"><span data-cfg="phoneDisplay">+60 11-2866 8276</span></a></li>
+          <li><a href="#" data-cfg-href="mailto"><span data-cfg="email">hello@example.com</span></a></li>
+          <li><a href="#book">Book appointment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Vet On Care Animal Clinic &amp; Surgery. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="#" data-cfg-href="whatsapp" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>
+    <span>WhatsApp us</span>
+  </a>
+</body>
+</html>

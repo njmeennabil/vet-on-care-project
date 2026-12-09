@@ -15,6 +15,12 @@ GitHub Pages, cPanel).
 3. Read through the service list, surgery list and FAQ answers in
    `index.html` and adjust them to what the clinic actually offers.
 
+## Bookings sheet and AI data analyst
+
+`apps-script/` holds a Google Apps Script that saves every booking to a
+Google Sheet and adds an AI analyst menu. Setup: `apps-script/README.md`.
+Then paste the web app URL into `bookingSheetUrl` in `assets/js/config.js`.
+
 ## Files
 
 | Path | What it is |
@@ -22,7 +28,9 @@ GitHub Pages, cPanel).
 | `index.html` | The page |
 | `assets/css/styles.css` | All styling |
 | `assets/js/config.js` | Clinic details (edit this) |
-| `assets/js/main.js` | Menu, scroll reveal, opening hours, booking form to WhatsApp |
+| `assets/js/main.js` | Menu, scroll reveal, opening hours, booking form (WhatsApp + sheet) |
+| `assets/js/chat.js` | Chat bubble (connects to the AI assistant when `chatServer` is set) |
+| `apps-script/` | Google Sheets bookings + AI data analyst |
 | `assets/img/` | Logo and favicon |
 | `design-system/vet-on-care/MASTER.md` | Design system generated with the UI UX Pro Max skill |
 

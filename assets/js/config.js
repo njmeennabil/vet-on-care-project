@@ -33,6 +33,10 @@ window.CLINIC = {
     { label: "Saturday",  day: 6, time: "9:00 am – 6:00 pm" },
     { label: "Sunday",    day: 0, time: "10:00 am – 4:00 pm" }
   ],
+  // Booking sheet: the Google Apps Script web app URL (ends in /exec), see apps-script/README.md.
+  // Leave empty to send bookings by WhatsApp only.
+  bookingSheetUrl: "",
+
   // Chat bubble: address of the AI assistant server, e.g. "https://vet-on-care-ai.up.railway.app".
   // Leave empty until the AI server is live: the bubble then answers hours, services and
   // emergencies itself and sends other questions to WhatsApp.

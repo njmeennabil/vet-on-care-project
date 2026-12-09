@@ -118,8 +118,40 @@
       if (f.notes.value.trim()) lines.push("Notes: " + f.notes.value.trim());
 
       var url = "https://wa.me/" + (C.whatsapp || "") + "?text=" + encodeURIComponent(lines.join("\n"));
+      // Open WhatsApp first, inside the click, so pop-up blockers allow it.
+      // (With "noopener" the browser never says whether it opened, so always offer a link.)
       window.open(url, "_blank", "noopener");
+      var waLink = '<a href="' + url + '" target="_blank" rel="noopener">open WhatsApp</a>';
+
+      if (!C.bookingSheetUrl) {
+        setStatus("ok", "WhatsApp has opened with your details. Press send there to finish your request. " +
+          "Didn't open? " + waLink.replace(">open", ">Open") + ".");
+        return;
+      }
+      var payload = {
+        name: f.name.value, phone: f.phone.value, pet: f.pet.value, species: f.species.value,
+        service: f.service.value, date: f.date.value, notes: f.notes.value, website: f.website.value
+      };
+      setStatus("busy", "Sending your request…");
+      // Google Apps Script web app: a simple text/plain POST (no CORS preflight); the reply is opaque.
+      fetch(C.bookingSheetUrl, { method: "POST", mode: "no-cors", keepalive: true, body: JSON.stringify(payload) })
+        .then(function () {
+          setStatus("ok", "✓ Request received. Our team will confirm your appointment time. " +
+            "WhatsApp has also opened with your details: press send there for a faster reply. " +
+            "Didn't open? " + waLink.replace(">open", ">Open") + ".");
+        })
+        .catch(function () {
+          setStatus("error", "We couldn't save your request online. Please " + waLink +
+            " and press send, or call us.");
+        });
     });
+
+    var statusEl = document.getElementById("form-status");
+    function setStatus(kind, html) {
+      statusEl.className = "form-status is-" + kind;
+      statusEl.innerHTML = html;   // only our own text and the wa.me link built above
+      statusEl.hidden = false;
+    }
     ["name", "phone"].forEach(function (n) {
       form.elements[n].addEventListener("input", function () {
         if (this.getAttribute("aria-invalid") === "true") check(this, "f-" + n + "-err");

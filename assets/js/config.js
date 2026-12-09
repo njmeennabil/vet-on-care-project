@@ -35,7 +35,7 @@ window.CLINIC = {
   ],
   // Booking sheet: the Google Apps Script web app URL (ends in /exec), see apps-script/README.md.
   // Leave empty to send bookings by WhatsApp only.
-  bookingSheetUrl: "",
+  bookingSheetUrl: "https://script.google.com/macros/s/AKfycbyHwfwMNmVi_MhjFfx1katJYoa2RohiWrQGqTZ_2vJYVkyFjXROXJWJkD53R4T8dCqENg/exec",
 
   // Chat bubble: address of the AI assistant server, e.g. "https://vet-on-care-ai.up.railway.app".
   // Leave empty until the AI server is live: the bubble then answers hours, services and
